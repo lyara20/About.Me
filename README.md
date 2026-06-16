@@ -1,22 +1,41 @@
 # About.Me
+
 # LYARA-Koroleva 👑
 
-**UI/UX Designer · Visual Architect · Security Interface Engineer**
+**Visual Designer · Interface Architect · Colour Systems Engineer**
 
-[![Design](https://img.shields.io/badge/🎨_OXIDE_Designer-7D5FFF?style=for-the-badge&logo=pinboard&logoColor=ffffff&labelColor=B4A0FF)](https://github.com/HyperSecurityLabs/OxideCE-v7.7.7ELITE)
-[![GitHub](https://img.shields.io/badge/🐙_GitHub-LYARA-557C94?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=64D2FF)](https://github.com/lyara)
+[![HyperSecurity](https://img.shields.io/badge/⎈_HyperSecurity_Offensive_Labs-557C94?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=00B478)](https://github.com/HyperSecurityLabs)
+[![OXIDE](https://img.shields.io/badge/🎨_OXIDE_Designer-7D5FFF?style=for-the-badge&logo=pinboard&logoColor=ffffff&labelColor=B4A0FF)](https://github.com/HyperSecurityLabs/OxideCE-v7.7.7ELITE)
+[![GitHub](https://img.shields.io/badge/🐙_GitHub-LYARA-64D2FF?style=for-the-badge&logo=github&logoColor=000000&labelColor=557C94)](https://github.com/lyara)
 [![Telegram](https://img.shields.io/badge/✉_Elite_Discuss-25D366?style=for-the-badge&logo=telegram&logoColor=ffffff&labelColor=00B478)](https://t.me/OXideElitev7Dicuss)
-[![Rust](https://img.shields.io/badge/⚙_Rust_UI-FF6B35?style=for-the-badge&logo=rust&logoColor=000000&labelColor=DEA584)](https://www.rust-lang.org/)
 
 ---
 
 ## About / О проекте
 
-LYARA-Koroleva is a visual architect specialising in security tool interface design.
-LYARA-Koroleva — визуальный архитектор, специализирующийся на дизайне интерфейсов для инструментов кибербезопасности.
+LYARA-Koroleva is a visual designer working under **HyperSecurity Offensive Labs** — a security research laboratory founded by **KHANINKALI**.
+LYARA-Koroleva — визуальный дизайнер, работающий в **HyperSecurity Offensive Labs** — лаборатории исследований безопасности, основанной **KHANINKALI**.
 
-She works on the intersection of CLI aesthetics and offensive security, creating colour systems, typography, animation, and visual identity for Rust-based security frameworks.
-Она работает на стыке эстетики командной строки и офенсив-секьюрити, создавая цветовые системы, типографику, анимацию и визуальную идентичность для security-фреймворков на Rust.
+She creates colour systems, typography, animations, and visual identity for CLI-based tools built by the lab.
+Она создаёт цветовые системы, типографику, анимацию и визуальную идентичность для инструментов лаборатории.
+
+Her work is about making complex tools clear, beautiful, and comfortable to use — turning raw terminal output into structured, readable interfaces.
+Её работа — делать сложные инструменты понятными, красивыми и удобными, превращая сырой вывод терминала в структурированные, читаемые интерфейсы.
+
+---
+
+### ❤️ HyperSecurity Offensive Labs × KHANINKALI
+
+> **HyperSecurity Offensive Labs** — лаборатория, где рождаются элитные инструменты.
+> Каждый проект создаётся с душой, каждая строка кода — с любовью.
+> KHANINKALI — основатель, архитектор, создатель.
+> LYARA — дизайнер, художник, вдохновение.
+>
+> *Вместе они делают безопасность красивой.* 💜
+
+[![KHANINKALI](https://img.shields.io/badge/⎈_KHANINKALI-Founder-FF6B35?style=for-the-badge&logo=github&logoColor=000000&labelColor=DEA584)](https://github.com/khaninkali)
+[![HyperSecurity](https://img.shields.io/badge/⚡_HyperSecurity_Labs-00B478?style=for-the-badge&logo=github&logoColor=000000&labelColor=50DCA0)](https://github.com/HyperSecurityLabs)
+[![OXIDE](https://img.shields.io/badge/🔷_OXIDE_v7.7.7-64D2FF?style=for-the-badge&logo=github&logoColor=000000&labelColor=557C94)](https://github.com/HyperSecurityLabs/OxideCE-v7.7.7ELITE)
 
 ---
 
@@ -24,38 +43,40 @@ She works on the intersection of CLI aesthetics and offensive security, creating
 
 ### 🎨 ELITE Color Palette / Палитра ELITE
 
-Full Kali Linux gradient theme: `ELITE_KALI`, `ELITE_CYAN`, `ELITE_BLUE`, `ELITE_JADE`, `ELITE_LAVENDER` — 8 constants covering the entire interface spectrum.
-Полная градиентная тема Kali Linux: 8 констант, покрывающих весь спектр интерфейса — от рамок до акцентов и подсветки.
+8 custom colour constants covering the entire interface — frames, accents, highlights, success states, warnings.
+8 кастомных цветовых констант, покрывающих весь интерфейс — рамки, акценты, подсветка, успех, предупреждения.
 
-### 🔄 BlazingShadow™ Fuzzing Interface / Интерфейс параллельного фаззинга
+`ELITE_KALI` · `ELITE_CYAN` · `ELITE_BLUE` · `ELITE_CYAN_B` · `ELITE_JADE` · `ELITE_JADE_B` · `ELITE_LAVENDER` · `ELITE_LAVENDER_B`
 
-Designed the concurrent fuzzing architecture with 3 parallel workers, chunk-based URL dispatching, and atomic counters for shared state.
-Спроектировала архитектуру конкурентного фаззинга с 3 параллельными воркерами, чанковой диспетчеризацией URL и атомарными счётчиками для разделяемого состояния.
+### 🔄 BlazingShadow™ Parallel Interface
 
-### 💎 Gradient Banner System / Система градиентного баннера
+Concurrent fuzzing UI design — 3 parallel workers, chunk-based dispatching, atomic counters for shared state visualisation.
+Дизайн интерфейса конкурентного фаззинга — 3 параллельных воркера, чанковая диспетчеризация, атомарные счётчики.
 
-4-colour gradient (purple → pink → green → blue) for the author/designer credit block, with per-line command gradients and 46-character separator lines.
-4-цветный градиент для блока авторства, с per-line градиентами команд и 46-символьными линиями-разделителями.
+### 💎 Gradient Banner System
 
-### 🌀 Braille Spinners & Progress Bar / Braille-спиннеры и прогресс-бар
+4-colour gradient (purple → pink → green → blue) for the author block, per-line command gradients, 46-char separator lines.
+4-цветный градиент для блока авторства, per-line градиенты команд, 46-символьные разделители.
 
-Dual braille spinners `[⠋⠏]` in brackets with ELITE_CYAN_B / ELITE_BLUE alternation. 10-block `▰▱` progress bar based on module index, not request count.
-Двойные braille-спиннеры в скобках с чередованием цветов. 10-блочный прогресс-бар на основе индекса модуля, а не количества запросов.
+### 🌀 Braille Spinners & Progress Bar
 
-### 🌐 HPP Detection UI / UI модуля HPP-детекции
+Dual braille spinners `[⠋⠏]` with colour alternation. 10-block `▰▱` progress bar indexed by module position.
+Двойные braille-спиннеры с чередованием цветов. 10-блочный прогресс-бар по индексу модуля.
 
-Interface design for the HTTP Parameter Pollution analysis module — 8 payload variants, baseline comparison logic, server behaviour delta detection.
-Дизайн интерфейса для модуля анализа HTTP Parameter Pollution — 8 вариантов пейлоадов, логика сравнения с baseline, детекция изменений поведения сервера.
+### 🌐 HPP Detection Interface
 
-### 📊 Severity Color Coding / Цветовое кодирование Severity
+UI for duplicate-parameter analysis — 8 test variants, baseline comparison, behavioural delta display.
+Интерфейс для анализа дублирующихся параметров — 8 тестовых вариантов, сравнение с baseline, отображение изменений.
 
-Critical → red bold, High → red, Medium → yellow, Low → blue, Info → lavender. Instant visual assessment of finding criticality.
-Мгновенная визуальная оценка критичности находки через цвет: Critical жирный красный, High красный, Medium жёлтый, Low синий, Info лавандовый.
+### 📊 Severity Color System
 
-### 🖥 HTML Report Theme / Тема HTML-отчётов
+Visual priority coding: Critical bold red, High red, Medium yellow, Low blue, Info lavender.
+Визуальное кодирование приоритетов: Critical жирный красный, High красный, Medium жёлтый, Low синий, Info лавандовый.
 
-Cyberpunk 2077 theme with scanlines, severity glow, and Kali colour scheme for HTML reports.
-Тема в стиле Cyberpunk 2077 с scanlines, свечением severity и цветовой схемой Kali.
+### 🖥 HTML Report Theme
+
+Cyberpunk 2077 theme with scanlines, severity glow, and colour-coded finding cards.
+Тема в стиле Cyberpunk 2077 с scanlines, свечением severity и цветными карточками находок.
 
 ---
 
@@ -72,28 +93,28 @@ Cyberpunk 2077 theme with scanlines, severity glow, and Kali colour scheme for H
 
 ---
 
-## Tech Stack / Инструменты
+## Tools / Инструменты
 
 | Domain | Tools |
 |--------|-------|
 | Interface Design | CLI typography, ANSI colour systems, Unicode art |
 | Colour Systems | HSL gradient math, terminal truecolor (24-bit) |
-| UX Research | Security tool workflows, scanning pipeline UX |
 | Animation | Braille frame sequences, progress bar algorithms |
-| Tools | Rust, Markdown, SVG, HTML/CSS |
+| Format | Rust, Markdown, SVG, HTML/CSS |
 
 ---
 
 ## Links / Ссылки
 
-[![OXIDE](https://img.shields.io/badge/⎈_OXIDE_v7.7.7_Elite-557C94?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=00B478)](https://github.com/HyperSecurityLabs/OxideCE-v7.7.7ELITE)
-[![GitHub](https://img.shields.io/badge/🐙_LYARA-64D2FF?style=for-the-badge&logo=github&logoColor=000000&labelColor=7D5FFF)](https://github.com/lyara)
-[![Telegram](https://img.shields.io/badge/✉_Elite_Discuss-25D366?style=for-the-badge&logo=telegram&logoColor=ffffff&labelColor=00B478)](https://t.me/OXideElitev7Dicuss)
+[![HyperSecurity](https://img.shields.io/badge/⎈_HyperSecurity_Offensive_Labs-557C94?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=00B478)](https://github.com/HyperSecurityLabs)
+[![KHANINKALI](https://img.shields.io/badge/❤️_KHANINKALI-FF6B35?style=for-the-badge&logo=github&logoColor=000000&labelColor=DEA584)](https://github.com/khaninkali)
+[![OXIDE](https://img.shields.io/badge/🔷_OXIDE_v7.7.7-64D2FF?style=for-the-badge&logo=github&logoColor=000000&labelColor=557C94)](https://github.com/HyperSecurityLabs/OxideCE-v7.7.7ELITE)
+[![LYARA](https://img.shields.io/badge/🐙_LYARA-7D5FFF?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=B4A0FF)](https://github.com/lyara)
 
 ---
 
 <div align="center">
-<sub>HyperSecurityLabs · OXIDE Framework · Design by LYARA-Koroleva</sub>
+<sub>HyperSecurity Offensive Labs · Design by LYARA-Koroleva · Founded by KHANINKALI ❤️</sub>
 </div>
 
 </div>
