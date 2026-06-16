@@ -19,10 +19,10 @@
 LYARA-Koroleva is a visual designer working under **HyperSecurity Offensive Labs** — a security research laboratory founded by **KHANINKALI**.
 LYARA-Koroleva — визуальный дизайнер, работающий в **HyperSecurity Offensive Labs** — лаборатории исследований безопасности, основанной **KHANINKALI**.
 
-She creates colour systems, typography, animations, and visual identity for CLI-based tools built by the lab.
+I create colour systems, typography, animations, and visual identity for CLI-based tools built by the lab.
 Она создаёт цветовые системы, типографику, анимацию и визуальную идентичность для инструментов лаборатории.
 
-Her work is about making complex tools clear, beautiful, and comfortable to use — turning raw terminal output into structured, readable interfaces.
+My work is about making complex tools clear, beautiful, and comfortable to use — turning raw terminal output into structured, readable interfaces.
 Её работа — делать сложные инструменты понятными, красивыми и удобными, превращая сырой вывод терминала в структурированные, читаемые интерфейсы.
 
 ---
