@@ -1,9 +1,12 @@
-# About.Me
+<div align="center">
 
-# LYARA-Koroleva 👑
+# 𝓛𝓨𝓐𝓡𝓐-𝓚𝓸𝓻𝓸𝓵𝓮𝓿𝓪 👑
+
+**𝓥𝓲𝓼𝓾𝓪𝓵 𝓓𝓮𝓼𝓲𝓰𝓷𝓮𝓻 · 𝓘𝓷𝓽𝓮𝓻𝓯𝓪𝓬𝓮 𝓐𝓻𝓬𝓱𝓲𝓽𝓮𝓬𝓽 · 𝓒𝓸𝓵𝓸𝓾𝓻 𝓢𝔂𝓼𝓽𝓮𝓶𝓼 𝓔𝓷𝓰𝓲𝓷𝓮𝓮𝓻**
 
 **Visual Designer · Interface Architect · Colour Systems Engineer**
 
+[![Rust](https://img.shields.io/badge/⚙_Rust_2021-FF6B35?style=for-the-badge&logo=rust&logoColor=000000&labelColor=DEA584)](https://www.rust-lang.org/)
 [![HyperSecurity](https://img.shields.io/badge/⎈_HyperSecurity_Offensive_Labs-557C94?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=00B478)](https://github.com/HyperSecurityLabs)
 [![OXIDE](https://img.shields.io/badge/🎨_OXIDE_Designer-7D5FFF?style=for-the-badge&logo=pinboard&logoColor=ffffff&labelColor=B4A0FF)](https://github.com/HyperSecurityLabs/OxideCE-v7.7.7ELITE)
 [![GitHub](https://img.shields.io/badge/🐙_GitHub-LYARA-64D2FF?style=for-the-badge&logo=github&logoColor=000000&labelColor=557C94)](https://github.com/lyara)
